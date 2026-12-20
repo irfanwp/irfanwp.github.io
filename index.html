@@ -4,19 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Muhammed Irfan N · Technical Lead – AI Engineer</title>
-  <meta name="description" content="Technical Lead and AI Engineer in Kerala, India. I build LangGraph agents that run real business operations, with safety controls in code, on top of 12+ years of PHP, WordPress and WooCommerce.">
+  <meta name="description" content="Technical Lead and AI Engineer in Kerala, India. I build AI agents that do real work inside businesses (support, QA and e-commerce), with safety controls in code, on top of 12+ years of production software.">
   <link rel="canonical" href="https://irfanwp.github.io/">
-  <meta name="theme-color" content="#0f2238">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="color-scheme" content="dark">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://irfanwp.github.io/">
   <meta property="og:title" content="Muhammed Irfan N · Technical Lead – AI Engineer">
-  <meta property="og:description" content="I build AI agents that run real business operations, on top of 12+ years of shipping production PHP, WordPress and WooCommerce software.">
+  <meta property="og:description" content="I build AI agents that do real work inside businesses: reading support tickets, testing websites, fixing problems safely and running e-commerce tasks.">
   <meta property="og:image" content="https://irfanwp.github.io/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Muhammed Irfan N, Technical Lead – AI Engineer">
+  <meta property="og:image:alt" content="Muhammed Irfan N, Technical Lead – AI Engineer, building production AI agents">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="stylesheet" href="styles.css">
@@ -31,7 +32,7 @@
     "image": "https://irfanwp.github.io/assets/photo.jpg",
     "address": { "@type": "PostalAddress", "addressLocality": "Kozhikode", "addressRegion": "Kerala", "addressCountry": "IN" },
     "alumniOf": "MEA Engineering College",
-    "knowsAbout": ["AI agents", "LangGraph", "Model Context Protocol", "Python", "TypeScript", "PHP", "Laravel", "WordPress", "WooCommerce"],
+    "knowsAbout": ["AI agents", "LangGraph", "Model Context Protocol", "Python", "FastAPI", "Playwright", "TypeScript", "PHP", "Laravel", "WordPress", "WooCommerce"],
     "sameAs": ["https://github.com/irfanwp", "https://www.linkedin.com/in/irfanmn"]
   }
   </script>
@@ -41,117 +42,157 @@
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="Muhammed Irfan N, back to top">Irfan<span>.</span></a>
+      <a class="brand" href="#top" aria-label="Muhammed Irfan N, back to top"><span class="brand-mark">MI</span><span class="brand-name">Muhammed Irfan N</span></a>
       <nav aria-label="Sections">
+        <a href="#about">About</a>
         <a href="#work">Work</a>
         <a href="#projects">Open source</a>
         <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
     <section class="hero" id="top">
+      <div class="glow" aria-hidden="true"></div>
       <div class="wrap hero-inner">
-        <picture>
-          <source srcset="assets/photo.webp" type="image/webp">
-          <img class="avatar" src="assets/photo.jpg" width="320" height="320" alt="Portrait of Muhammed Irfan N">
-        </picture>
         <div class="hero-text">
-          <p class="eyebrow">Technical Lead – AI Engineer</p>
-          <h1>Muhammed Irfan N</h1>
-          <p class="lead">I build AI agents that run real business operations, on top of 12+ years of shipping
-            production PHP, WordPress and WooCommerce software.</p>
-          <p class="meta">Kozhikode, Kerala, India · Open to remote roles or relocation</p>
+          <div class="who">
+            <picture>
+              <source srcset="assets/photo.webp" type="image/webp">
+              <img class="avatar" src="assets/photo.jpg" width="320" height="320" alt="Portrait of Muhammed Irfan N">
+            </picture>
+            <div>
+              <p class="who-name">Muhammed Irfan N</p>
+              <p class="who-role">Technical Lead – AI Engineer</p>
+            </div>
+          </div>
+          <h1>Building <span class="grad">production AI agents</span> that do real work.</h1>
+          <p class="lead">Agents that read support tickets, test websites, fix problems safely and run e-commerce
+            tasks, built on 12+ years of shipping production software in PHP, Node.js and Python.</p>
+          <p class="meta"><span class="dot" aria-hidden="true"></span>Kozhikode, Kerala, India · Open to remote roles or relocation</p>
           <div class="actions">
-            <a class="btn primary" href="https://www.linkedin.com/in/irfanmn">LinkedIn</a>
-            <a class="btn" href="https://github.com/irfanwp">GitHub</a>
+            <a class="btn primary" href="https://www.linkedin.com/in/irfanmn">Connect on LinkedIn</a>
+            <a class="btn" href="https://github.com/irfanwp">View GitHub</a>
           </div>
         </div>
+
+        <figure class="terminal" aria-label="Example run of an AI support agent">
+          <div class="term-bar">
+            <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="term-title">agent-run</span>
+          </div>
+          <ol class="term-body">
+            <li><span class="arrow">▸</span> ticket received</li>
+            <li><span class="arrow">▸</span> plan <span class="sep">·</span> reproduce issue</li>
+            <li><span class="arrow">▸</span> browser check on staging <span class="note">reproduced</span></li>
+            <li><span class="arrow">▸</span> apply fix <span class="note">rollback ready</span></li>
+            <li><span class="arrow">▸</span> smoke checks <span class="note">passed</span></li>
+            <li class="ok"><span class="arrow">✓</span> verified <span class="sep">·</span> ready for human review</li>
+          </ol>
+          <figcaption>Every change is checked in a real browser, can be undone, and waits for a person before it ships.</figcaption>
+        </figure>
+      </div>
+
+      <div class="wrap">
+        <ul class="facts">
+          <li><strong>12+ years</strong><span>building production software</span></li>
+          <li><strong>Every day</strong><span>my agents run real support, QA and e-commerce work</span></li>
+          <li><strong>4 countries</strong><span>e-commerce clients in the UK, US, Canada and Australia</span></li>
+        </ul>
       </div>
     </section>
 
-    <section class="section pillars" aria-labelledby="what-title">
-      <div class="wrap">
-        <h2 id="what-title">What I do</h2>
-        <div class="grid three">
-          <article class="pillar">
-            <h3>Agentic AI systems</h3>
-            <p>Multi-agent systems in LangGraph that read, research, reason and act: support, browser-based QA,
-              merchandising and research, with a person approving anything risky.</p>
-          </article>
-          <article class="pillar">
-            <h3>Safety in code, not in the prompt</h3>
-            <p>Allowlisted actions, limits on turns, cost and changes, data redaction, audit logs and automatic
-              rollback, so an agent can only do what it is allowed to do.</p>
-          </article>
-          <article class="pillar">
-            <h3>E-commerce, end to end</h3>
-            <p>WooCommerce internals, REST APIs, Laravel back ends and integrations with inventory, shipping and
-              ERP systems, built over more than a decade of production work.</p>
-          </article>
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap about">
+        <div>
+          <p class="kicker">About</p>
+          <h2 id="about-title">From e-commerce platforms to AI systems that run every day</h2>
+          <p>I'm a Technical Lead and AI Engineer at a WooCommerce support agency. Over the last two years my work has
+            moved from building e-commerce platforms to designing and building AI agents that handle real support, QA
+            and store operations.</p>
+          <p>Before AI, I spent a decade on WooCommerce, WordPress and Laravel: custom plugins, inventory and shipping
+            integrations, REST APIs and platforms for retailers in the UK, US, Canada and Australia. That background is
+            why my agents work with real business systems, not demos.</p>
+          <p>I'm looking for AI Engineer, Applied AI and Forward Deployed roles where agents meet real business systems.</p>
+        </div>
+        <div class="principles">
+          <p class="kicker">How I work</p>
+          <ol>
+            <li>
+              <h3>Safety in code, not in prompts</h3>
+              <p>Allowlisted actions, limits on turns, cost and changes, redaction, audit logs and automatic rollback.
+                Live sites are never touched by an agent.</p>
+            </li>
+            <li>
+              <h3>A person approves what matters</h3>
+              <p>Agents propose; a human approves fixes, prices and campaigns before anything goes live.</p>
+            </li>
+            <li>
+              <h3>The right model for each task</h3>
+              <p>Cheap, fast models for routine steps and stronger ones where reasoning matters, to keep cost under
+                control.</p>
+            </li>
+          </ol>
         </div>
       </div>
     </section>
 
     <section class="section alt" id="work" aria-labelledby="work-title">
       <div class="wrap">
-        <h2 id="work-title">Selected work</h2>
-        <p class="section-intro">Systems I designed and built in my current role. Described without client or
-          product details.</p>
+        <p class="kicker">Selected work</p>
+        <h2 id="work-title">Systems I designed and built</h2>
+        <p class="section-intro">Production systems from my current role, described without client or product details.</p>
         <div class="grid two">
-          <article class="card">
+          <article class="card feature">
             <h3>Multi-agent support system</h3>
-            <p>A FastAPI and LangGraph application with three agents: one summarises support tickets and suggests
-              fixes, one reproduces the reported website problem in a real browser, and one fixes confirmed
-              problems on the customer's staging site.</p>
+            <p>A FastAPI and LangGraph application with three agents: one turns helpdesk tickets into summaries and
+              suggested fixes, one reproduces the reported problem in a real browser, and one applies verified fixes on
+              the customer's staging site, with every change undoable.</p>
             <ul class="tags"><li>Python</li><li>FastAPI</li><li>LangGraph</li><li>Playwright</li></ul>
           </article>
           <article class="card">
-            <h3>A safety model for an agent that changes live systems</h3>
+            <h3>A safety model for an agent that changes real systems</h3>
             <p>Staging-only writes, about 60 allowlisted WP-CLI actions that record their own undo, git-backed code
               patches from a coding agent with turn, cost and diff limits, smoke checks and automatic rollback.</p>
             <ul class="tags"><li>Guardrails</li><li>WP-CLI</li><li>Claude Agent SDK</li></ul>
           </article>
           <article class="card">
-            <h3>Browser QA agents</h3>
-            <p>LangGraph pipelines with Playwright and browser-use agents that check whether a fix worked using a
-              vision-model judge, run Lighthouse audits, read store settings without changing them and place test
-              orders on staging.</p>
+            <h3>AI QA toolkit</h3>
+            <p>Browser agents and a vision model that check completed work, run speed audits, read store settings
+              without changing them and place test orders on staging.</p>
             <ul class="tags"><li>LangGraph</li><li>browser-use</li><li>Vision models</li><li>Lighthouse</li></ul>
           </article>
           <article class="card">
             <h3>Merchandising agents with human approval</h3>
-            <p>For a B2B wholesale retailer: agents that sync two years of sales, choose seasonal collections from
-              web trend research, shortlist slow-moving stock, wait for a person's approval, then set sale prices
-              and create email campaigns.</p>
+            <p>For a B2B wholesale retailer: agents that sync two years of sales, pick seasonal collections from web
+              trend research, shortlist slow-moving stock, wait for a person's approval, then set sale prices and launch
+              email campaigns.</p>
             <ul class="tags"><li>LangGraph</li><li>Human-in-the-loop</li><li>Web research</li></ul>
           </article>
           <article class="card">
             <h3>AI shopping assistant back end</h3>
-            <p>A Laravel 11 service behind a WooCommerce plugin: a shopping assistant using tool calling,
-              embedding-based product search, personalised recommendations, per-store usage metering and an admin
-              panel, covered by 395 PHPUnit tests.</p>
+            <p>A Laravel 11 service behind a WooCommerce plugin: a shopping assistant and recommendation engine with
+              tool calling, embedding-based product search and per-store usage metering, covered by 395 PHPUnit tests.</p>
             <ul class="tags"><li>Laravel</li><li>OpenAI</li><li>Embeddings</li><li>PHPUnit</li></ul>
           </article>
           <article class="card">
-            <h3>Store-owner chat over MCP</h3>
-            <p>A Node.js chat server that answers store owners' questions from live WooCommerce data through a
-              read-only MCP server (adapted from an open-source one), with encrypted store keys, rate limiting and
-              a React chat widget for WordPress.</p>
+            <h3>Store-data chat over MCP</h3>
+            <p>A Node.js chat assistant that answers store owners' questions from live WooCommerce data through a
+              read-only MCP server (adapted from an open-source one), with encrypted store keys and rate limiting.</p>
             <ul class="tags"><li>Node.js</li><li>MCP</li><li>React</li><li>WooCommerce</li></ul>
           </article>
         </div>
-        <p class="also">Also: an AI lead-research tool that turns web search into scored, evidence-backed leads
-          for human review, and scheduled Playwright monitoring of shopping journeys with tests written from plain
-          English.</p>
+        <p class="also"><span>Also</span> browser-based monitoring that checks stores from homepage to checkout with
+          AI-generated tests, and an AI lead-research tool that turns web search into scored, evidence-backed leads.</p>
       </div>
     </section>
 
     <section class="section" id="projects" aria-labelledby="projects-title">
       <div class="wrap">
-        <h2 id="projects-title">Open-source projects</h2>
+        <p class="kicker">Open source</p>
+        <h2 id="projects-title">Projects you can run</h2>
         <p class="section-intro">Written from scratch on my own time, with sample data, tests and a quick start.</p>
         <div class="grid two">
           <article class="project">
@@ -159,10 +200,10 @@
               <img src="assets/woocommerce-mcp-server.webp" width="1000" height="625" loading="lazy" alt="">
             </a>
             <div class="project-body">
-              <h3><a href="https://github.com/irfanwp/woocommerce-mcp-server">woocommerce-mcp-server</a></h3>
-              <p>An MCP server that lets Claude and other AI assistants read a WooCommerce store's products, orders
-                and customers safely: read-only by default, customer data masked, nothing to install on the store,
-                and tested end to end against a real store on every commit.</p>
+              <h3><a href="https://github.com/irfanwp/woocommerce-mcp-server">woocommerce-mcp-server <span aria-hidden="true">↗</span></a></h3>
+              <p>An MCP server that lets Claude and other AI assistants read a WooCommerce store's products, orders and
+                customers safely: read-only by default, customer data masked, nothing to install on the store, and
+                tested end to end against a real store on every commit.</p>
               <ul class="tags"><li>TypeScript</li><li>MCP SDK</li><li>Zod</li><li>Vitest</li></ul>
             </div>
           </article>
@@ -171,10 +212,10 @@
               <img src="assets/helpdesk-agent.webp" width="1000" height="750" loading="lazy" alt="">
             </a>
             <div class="project-body">
-              <h3><a href="https://github.com/irfanwp/helpdesk-agent">helpdesk-agent</a></h3>
-              <p>An AI helpdesk assistant that answers customer questions from your help articles, cites its
-                sources, and hands the conversation to a human through a ticket when it isn't sure. Guardrails in
-                code and an answer-quality eval that runs on every commit.</p>
+              <h3><a href="https://github.com/irfanwp/helpdesk-agent">helpdesk-agent <span aria-hidden="true">↗</span></a></h3>
+              <p>An AI helpdesk assistant that answers customer questions from your help articles, cites its sources,
+                and hands the conversation to a human through a ticket when it isn't sure. Guardrails in code and an
+                answer-quality eval that runs on every commit.</p>
               <ul class="tags"><li>Python</li><li>LangGraph</li><li>FastAPI</li><li>pytest</li></ul>
             </div>
           </article>
@@ -184,35 +225,37 @@
 
     <section class="section alt" id="experience" aria-labelledby="experience-title">
       <div class="wrap">
-        <h2 id="experience-title">Experience</h2>
+        <p class="kicker">Experience</p>
+        <h2 id="experience-title">12+ years of production software</h2>
         <ol class="timeline">
           <li>
             <div class="when">Feb 2024 – Present</div>
             <div class="what">
               <h3>Technical Lead – AI Engineer</h3>
               <p class="org">StorePro (CloudSpring Technologies) · Kozhikode</p>
-              <p>Design and build the company's AI agents (see Selected work). Lead a team of developers
-                delivering WordPress and WooCommerce solutions; set architecture across WordPress, Laravel, Node.js
-                and Python apps; own technical planning, code reviews and production deployments.</p>
+              <p>Design and build AI agents and LLM applications for support, QA and client e-commerce work. Deliver
+                complex WooCommerce integrations (inventory, multi-warehouse, shipping, ERP). Lead a team of developers
+                and own architecture, code reviews and production deployments.</p>
             </div>
           </li>
           <li>
             <div class="when">Oct 2019 – Feb 2024</div>
             <div class="what">
-              <h3>Senior WordPress &amp; PHP Developer</h3>
+              <h3>Senior Software Engineer – WordPress, WooCommerce &amp; Laravel</h3>
               <p class="org">StorePro (CloudSpring Technologies) · Kozhikode</p>
-              <p>Architected a Laravel REST API for an e-commerce inventory platform: per-user databases,
-                WooCommerce sync over OAuth and webhooks, GA4 analytics, scheduled product experiments and AI
-                product descriptions. Built and maintained WooCommerce plugins, and customer-platform features such
-                as an account dashboard, a support portal with single sign-on, and a licensing and update server.</p>
+              <p>Built WordPress and WooCommerce solutions, custom plugins and platform customisations for clients.
+                Designed Laravel REST APIs for e-commerce, including an inventory platform with WooCommerce webhook sync,
+                GA4 analytics and scheduled product experiments, plus the licensing and update server behind the
+                company's premium plugins.</p>
             </div>
           </li>
           <li>
             <div class="when">Feb 2018 – Oct 2019</div>
             <div class="what">
-              <h3>Senior PHP Developer (Laravel)</h3>
+              <h3>Senior PHP Developer</h3>
               <p class="org">PurpleNode Networks &amp; Solutions · Kozhikode</p>
-              <p>Built school management and billing applications, and contributed to an educational ERP platform.</p>
+              <p>Built school management and billing applications, contributed to an educational ERP platform,
+                integrated SMS notifications and tuned MySQL performance.</p>
             </div>
           </li>
           <li>
@@ -220,8 +263,8 @@
             <div class="what">
               <h3>WordPress Developer</h3>
               <p class="org">CloudSpring Technologies · Kozhikode</p>
-              <p>Developed and maintained client WordPress websites, with custom themes and business-specific
-                features.</p>
+              <p>Developed and maintained client WordPress websites: custom themes and features, performance and
+                security hardening, payment gateways and third-party integrations.</p>
             </div>
           </li>
           <li>
@@ -238,7 +281,8 @@
 
     <section class="section" aria-labelledby="skills-title">
       <div class="wrap">
-        <h2 id="skills-title">Skills</h2>
+        <p class="kicker">Skills</p>
+        <h2 id="skills-title">Tools I use</h2>
         <dl class="skills">
           <div><dt>AI &amp; agents</dt><dd>LangGraph, LangChain, multi-agent orchestration, tool calling, structured outputs, human-in-the-loop, LLM-as-judge evals, embedding-based search, Model Context Protocol (MCP)</dd></div>
           <div><dt>Models &amp; SDKs</dt><dd>OpenAI (Responses API, embeddings, vision), Anthropic Claude API, Claude Agent SDK, Claude Code</dd></div>
@@ -250,20 +294,20 @@
       </div>
     </section>
 
-    <section class="section alt" aria-labelledby="more-title">
+    <section class="section alt" aria-label="Education and community">
       <div class="wrap grid two">
         <div>
-          <h2 id="more-title">Education &amp; learning</h2>
+          <p class="kicker">Education &amp; learning</p>
           <ul class="plain">
-            <li><strong>B.Tech, Computer Science</strong>, MEA Engineering College (University of Calicut), 2010 – 2014</li>
-            <li><strong>Introduction to LangGraph</strong>, LangChain Academy, 2026</li>
+            <li><strong>B.Tech, Computer Science</strong><span>MEA Engineering College (University of Calicut), 2010 – 2014</span></li>
+            <li><strong>Foundation: Introduction to LangGraph (Python)</strong><span>LangChain Academy, 2026</span></li>
           </ul>
         </div>
         <div>
-          <h2>Community</h2>
+          <p class="kicker">Community</p>
           <ul class="plain">
-            <li>Volunteer, <strong>WordCamp Kerala 2024</strong>, Kozhikode</li>
-            <li>Attended <strong>WordCamp Asia 2026</strong> and <strong>Barcamp Kerala 2026</strong></li>
+            <li><strong>Volunteer, WordCamp Kerala 2024</strong><span>Kozhikode</span></li>
+            <li><strong>WordCamp Asia 2026 · Barcamp Kerala 2026</strong><span>Attendee</span></li>
           </ul>
         </div>
       </div>
@@ -271,21 +315,24 @@
 
     <section class="section contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap">
-        <h2 id="contact-title">Let's talk</h2>
-        <p class="lead">I'm open to remote roles in AI engineering, agentic AI and technical leadership, and to
-          relocation for the right team. The quickest way to reach me is a message on LinkedIn.</p>
-        <div class="actions">
-          <a class="btn primary" href="https://www.linkedin.com/in/irfanmn">Message me on LinkedIn</a>
-          <a class="btn" href="https://github.com/irfanwp">GitHub</a>
+        <div class="contact-card">
+          <p class="kicker">Contact</p>
+          <h2 id="contact-title">Let's build agents that do real work</h2>
+          <p class="lead">I'm open to AI Engineer, Applied AI and Forward Deployed roles, remote or with relocation for
+            the right team. The quickest way to reach me is a message on LinkedIn.</p>
+          <div class="actions">
+            <a class="btn primary" href="https://www.linkedin.com/in/irfanmn">Message me on LinkedIn</a>
+            <a class="btn" href="https://github.com/irfanwp">View GitHub</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
-      <p>© 2026 Muhammed Irfan N · Hand-written HTML and CSS, hosted on GitHub Pages ·
-        <a href="https://github.com/irfanwp/irfanwp.github.io">Source</a></p>
+    <div class="wrap footer-inner">
+      <p>© 2026 Muhammed Irfan N</p>
+      <p>Hand-written HTML and CSS, hosted on GitHub Pages · <a href="https://github.com/irfanwp/irfanwp.github.io">Source</a></p>
     </div>
   </footer>
 </body>
