@@ -114,7 +114,6 @@ nav .nav-cta:hover { border-color: var(--indigo); }
 
 .lead { font-size: 1.18rem; color: #c9cfe0; max-width: 36em; }
 .meta { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: .96rem; }
-.dot { width: 9px; height: 9px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 4px rgba(74, 222, 128, .15); flex: none; }
 
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
 .btn {
